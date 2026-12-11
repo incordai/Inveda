@@ -48,12 +48,13 @@ categories = incord.inveda.categories()
 - **Context bundles:** `auto`, `equity`, `crypto`, `macro`, `company`, `dev_docs`, `news_brief`
 - **Direct domain sources:** `markets`, `crypto`, `edgar`, `news` (19 isolated categories), `docs`, `extract`
 - **Freshness windows:** `1h`, `4h`, `12h`, `24h` (default), `48h`, `7d`, `30d`
+- **Headless CLI config (`inveda config`)**: Configure TOML settings and bearer keys directly on headless Linux servers and CI containers.
 
 ## Links
-- **Official SDK (TypeScript & Python):** https://github.com/incordai/incord-sdk
+- **Official SDK v0.2.2 (TypeScript & Python):** https://github.com/incordai/incord-sdk
 - **npm:** https://www.npmjs.com/package/@incordai/sdk
 - **PyPI:** https://pypi.org/project/incord-sdk/
 - **Documentation:** https://incord.ai/docs
 - **Benchmarks:** https://incord.ai/benchmarks · https://github.com/incordai/watchman-benchmarks
-- **Watchman Desktop:** https://incord.ai/download
+- **Watchman v1.0.8 (Desktop + Linux Headless CLI):** https://incord.ai/download
 - **Security & Vulnerability Reports:** security@incord.ai
